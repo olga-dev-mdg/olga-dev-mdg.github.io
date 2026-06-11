@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="deny">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+
+  <!-- SEO de base -->
+  <meta name="description" content="Olga Andriamiharisoa — Développeuse Python & Web à Antananarivo, Madagascar. Django, automatisation Excel, web scraping, ERP.">
+  <meta name="keywords" content="développeuse python madagascar, django developer, web scraping, automatisation excel, ERP madagascar, freelance web madagascar">
+  <meta name="author" content="Olga Andriamiharisoa">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://olga-dev-mdg.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Olga Andriamiharisoa — Python & Web Developer">
+  <meta property="og:description" content="Développeuse Python & Web à Madagascar. Django, automatisation, ERP, web scraping.">
+  <meta property="og:image" content="https://olga-dev-mdg.github.io/ASSETS/MEDIAS/profil.png">
+  <meta property="og:url" content="https://olga-dev-mdg.github.io/">
+  <meta property="og:locale" content="fr_FR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Olga Andriamiharisoa — Python & Web Developer">
+  <meta name="twitter:description" content="Développeuse Python & Web à Madagascar. Django, automatisation, ERP.">
+  <meta name="twitter:image" content="https://olga-dev-mdg.github.io/ASSETS/MEDIAS/profil.png">
+
+  <!-- JSON-LD  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Olga Andriamiharisoa",
+    "jobTitle": "Python & Web Developer",
+    "url": "https://olga-dev-mdg.github.io/",
+    "image": "https://olga-dev-mdg.github.io/ASSETS/MEDIAS/profil.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Antananarivo",
+      "addressCountry": "MG"
+    },
+    "sameAs": [
+      "https://github.com/olga-dev-mdg"
+    ]
+  }
+  </script>
+
+  <title>Olga Andriamiharisoa — Python Developer | Web & Automation</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="./ASSETS/MEDIAS/logo_png.png" type="image/png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&family=Playfair+Display:wght@600&family=Raleway:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./ASSETS/CSS/style.css">
+</head>
+<body>
+
+  <!-- ===================== LANGUAGE SWITCH ===================== -->
+  <div class="lang-switch">
+    <button onclick="setLanguage('fr')" id="btn-fr" class="lang-btn active">FR</button>
+    <span>|</span>
+    <button onclick="setLanguage('en')" id="btn-en" class="lang-btn">EN</button>
+  </div>
+
+  <!-- ===================== INTRO ANIMATION ===================== -->
+  <div class="intro-animation" id="intro">
+    <div class="intro-first-name">
+      <span class="intro-O">O</span>
+      <span class="intro-lga">lga</span>
+    </div>
+    <div class="intro-last-name">
+      <span class="intro-A">A</span>
+      <span class="intro-ndria">ndriamiharisoa</span>
+    </div>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="section-hero" class="hero">
+    <h1 class="hero-title"
+        data-fr="PYTHON & DÉVELOPPEUR WEB"
+        data-en="PYTHON & WEB DEVELOPER">
+      PYTHON & <span>DÉVELOPPEUR</span> WEB
+    </h1>
+
+    <p class="hero-stack"
+      data-fr="Django · Automatisation Excel · Extraction de données (Web Scraping) · ERP"
+      data-en="Django · Excel Automation · Web Scraping · ERP Systems">
+      Automatisation Excel · Extraction de données (Web Scraping) · ERP
+    </p>
+
+    <p class="hero-subtitle"
+      data-fr="Je transforme vos idées en applications web, scripts Python et rapports automatiques."
+      data-en="I turn your ideas into web apps, Python scripts and automation reports.">
+      Je transforme vos idées en applications web, scripts Python et rapports automatiques.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#section-exploits"
+        class="btn-primary"
+        data-fr="Voir Projets"
+        data-en="View Projects">
+        Voir Projets
+      </a>
+
+      <a href="#section-contact"
+        class="btn-secondary"
+        data-fr="Contact"
+        data-en="Get in touch">
+        Contact
+      </a>
+    </div>
+
+    <div class="hero-tagline" aria-hidden="true" id="tagline-fr">
+      <span>Q</span><span>u</span><span>i</span>
+      <span class="space"></span>
+      <span>s</span><span>u</span><span>i</span><span>s</span><span>-</span><span>j</span><span>e</span>
+      <span class="space"></span>
+      <span>?</span>
+    </div>
+    <div class="hero-tagline" aria-hidden="true" id="tagline-en" style="display:none;">
+      <span>W</span><span>h</span><span>o</span>
+      <span class="space"></span>
+      <span>a</span><span>m</span>
+      <span class="space"></span>
+      <span>I</span>
+      <span class="space"></span>
+      <span>?</span>
+    </div>
+
+    <a href="#section-about" class="arrow-down" aria-label="Défiler vers le bas"></a>
+  </section>
+
+  <!-- ===================== À PROPOS ===================== -->
+  <section id="section-about" class="about">
+    <div class="about-container">
+
+      <!-- Texte de présentation -->
+      <div class="about-text">
+        <p data-aos="fade-left">
+          <strong>Olga ANDRIAMIHARISOA</strong>
+        </p>
+        
+        <p data-aos="fade-right"
+          data-html="true"
+          data-fr="Développeuse Python & Web basée à <strong>Antananarivo, Madagascar</strong>. Depuis 2 ans, je conçois des solutions digitales concrètes — des sites vitrines aux applications Django, en passant par l'automatisation de données et les systèmes ERP."
+          data-en="Python & Web Developer based in <strong>Antananarivo, Madagascar</strong>. For 2 years, I have been building concrete digital solutions — from showcase websites to Django applications, including data automation and ERP systems.">
+        
+          Développeuse Python & Web basée à <strong>Antananarivo, Madagascar</strong>.
+          Depuis 2 ans, je conçois des solutions digitales concrètes — des sites vitrines
+          aux applications Django, en passant par l'automatisation de données et les systèmes ERP.
+        </p>
+
+        <p data-aos="fade-right" data-aos-delay="100"
+          data-html="true"
+          data-fr="Ce qui me distingue : je <strong>comprends d'abord le besoin du client</strong>
+          avant d'écrire la moindre ligne de code. Je livre des solutions simples, efficaces
+          et bien documentées."
+          data-en="What sets me apart: I <strong>first understand the client’s needs</strong> before writing a single line of code. I deliver simple, efficient, and well-documented solutions.">
+          Ce qui me distingue : je <strong>comprends d'abord le besoin du client</strong>
+          avant d'écrire la moindre ligne de code. Je livre des solutions simples, efficaces
+          et bien documentées.
+        </p>
+
+        <p data-aos="fade-right" data-aos-delay="200"
+          data-html="true"
+          data-fr="Actuellement, je développe un <strong>ERP complet pour une PME malgache</strong>
+          (Soavokatra) et je propose des services d'automatisation Excel et de scraping web."
+          data-en="Currently, I am developing a <strong>complete ERP system for a Malagasy SME</strong> (Soavokatra), and I also offer Excel automation and web scraping services.">
+          Actuellement, je développe un <strong>ERP complet pour une PME malgache</strong>
+          (Soavokatra) et je propose des services d'automatisation Excel et de scraping web.
+        </p>
+
+        <p class="availability" data-aos="fade-up" data-aos-delay="500"
+          data-html="true"
+          data-fr="<i class='fas fa-circle avail-dot'></i> <strong>Disponible</strong> pour des missions en local et en remote"
+          data-en="<i class='fas fa-circle avail-dot'></i> <strong>Available</strong> for local and remote work">
+
+          <i class="fas fa-circle avail-dot"></i>
+          <strong>Disponible</strong> pour des missions en local et en remote
+        </p>
+      </div>
+      
+
+      <!-- Icônes de compétences -->
+      <div class="about-icons">
+        <div class="icon-item"><i class="fab fa-html5" data-aos="fade-up"></i></div>
+        <div class="icon-item"><i class="fab fa-css3-alt" data-aos="fade-up"></i></div>
+        <div class="icon-item"><i class="fab fa-js" data-aos="fade-up"></i></div>
+        <div class="icon-item"><i class="fab fa-python" data-aos="fade-up"></i></div>
+        <div class="icon-item"><i class="fas fa-database" data-aos="fade-up"></i></div>
+      </div>
+
+      <!-- Photo de profil -->
+      <div class="about-photo">
+        <img src="./ASSETS/MEDIAS/profil.png" alt="Photo de profil — Olga ANDRIAMIHARISOA" data-aos="fade-left">
+        <div class="about-badge">
+          <i class="fab fa-python"></i>
+          <span
+            data-fr="Développeuse Python"
+            data-en="Python Developer">
+            Python Developer</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider de compétences -->
+    <div class="skills-slider">
+      <div class="skills-group active">
+        <div>Python · Django · Odoo</div>
+        <div
+          data-fr="Applications web"
+          data-en="Web applications">
+          Applications web
+        </div>
+
+        <div 
+            data-fr="Automatisation Excel · Extraction de données (Web Scraping)"
+            data-en="Excel Automation · Data Extraction (Web Scraping)">
+          Automatisation Excel · Extraction de données (Web Scraping)
+        </div>
+
+        <div 
+            data-fr="ERP & Gestion d'entreprise"
+            data-en="ERP & Business Management Systems">
+          ERP & Gestion d'entreprise
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <div 
+            data-fr="PyQt · Kivy · Applications de bureau"
+            data-en="PyQt · Kivy · Desktop application development">
+          PyQt · Kivy · Applications desktop
+        </div>
+
+        <div 
+            data-fr="PostgreSQL · SQLite"
+            data-en="PostgreSQL · SQLite relational databases">
+          PostgreSQL · SQLite
+        </div>
+
+        <div 
+            data-fr="HTML · CSS · JavaScript"
+            data-en="HTML · CSS · JavaScript (frontend development)">
+          HTML · CSS · JavaScript
+        </div>
+
+        <div 
+            data-fr="Code propre, maintenable et bien documenté"
+            data-en="Clean, maintainable and well-documented code">
+          Code propre, maintenable et bien documenté
+        </div>
+      </div>
+    </div>
+    <div class="scroll-container">
+
+      <!-- flèche montant -->
+      <div class="scroll-button to-up" onclick="scrollToTop()">
+          <a href="#section-hero" ><i class="fas fa-code-branch"></i></a>
+      </div>
+  
+      <!-- Réseaux sociaux -->
+      <div class="social-links">
+          <a href="https://github.com/olga-dev-mdg" target="_blank">
+              <i class="fab fa-github"></i>
+          <a>
+          <a href="#section-contact">
+              <i class="fas fa-envelope"></i>
+          </a>
+      </div>
+  
+      <!-- Flèche descendant -->
+      <div class="scroll-button to-down" onclick="scrollToBottom()">
+          <a href="#section-contact"><i class="fas fa-code-branch"></i></a>
+      </div>
+      
+  </div>  
+  </section>
+
+  <!-- ===================== RÉALISATIONS ===================== -->
+  <section id="section-exploits" class="exploits">
+     <h2 class="section-title"
+        data-aos="fade-down"
+        data-fr="Mes Réalisations"
+        data-en="My Work">
+      Mes Réalisations
+    </h2>
+
+    <!-- Filtres -->
+    <div class="filter-bar" data-aos="fade-up">
+      <button class="filter-btn active"
+              data-filter="all"
+              data-fr="Tous"
+              data-en="All">
+        Tous
+      </button>
+      <button class="filter-btn" data-filter="html">HTML / CSS / JS</button>
+      <button class="filter-btn" data-filter="python">Python / Django</button>
+      
+       <button class="filter-btn"
+        data-filter="en-cours"
+        data-fr="En cours"
+        data-en="In Progress">
+        En cours
+      </button>
+    </div>
+
+    <!-- Grille de projets -->
+    <div class="projects-grid">
+
+      <!-- Projet 1 : CFLC Madagascar -->
+      <article class="project-card" data-category="html" data-aos="fade-up" data-aos-delay="0">
+        <div class="project-visual">
+          <img src="./ASSETS/MEDIAS/cflc-screenshot.png" alt="Site CFLC Madagascar">
+          <div class="badge">
+            <span class="project-badge badge-client">CLIENT</span>
+          </div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-info">
+            <h3>CFLC Madagascar</h3>
+
+            <p data-fr="Site vitrine pour une école de formation de langue chinoise à Madagascar."
+              data-en="Showcase website for a Chinese language training school in Madagascar.">
+              Site vitrine pour une école de formation de langue chinoise à Madagascar.
+            </p>
+
+            <div class="tech-tags">
+              <span class="tech-tag"><i class="fab fa-html5"></i> HTML</span>
+              <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS</span>
+              <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="tech-tag"><i class="fas fa-mobile-alt"></i> Responsive</span>
+            </div>
+
+            <a href="https://www.cflc-madagascar.org" class="btn-project" target="_blank" rel="noopener"
+              data-fr="Voir le site"
+              data-en="View Website">
+              Voir le site <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projet 2 : Portfolio Rédactrice -->
+      <article class="project-card" data-category="html" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-visual">
+          <img src="./ASSETS/MEDIAS/emma-screenshot.png" alt="Portfolio Emma — Rédactrice Web">
+          <div class="badge">
+            <span class="project-badge badge-client">CLIENT</span>
+          </div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-info">
+            <h3 data-fr="Portfolio — Rédactrice Web"
+                data-en="Portfolio — Web Copywriter">
+              Portfolio — Rédactrice Web
+            </h3>
+
+            <p data-fr="Portfolio professionnel pour une rédactrice web. Design épuré, responsive, déployé sur GitHub Pages."
+              data-en="Professional portfolio for a web copywriter. Clean, responsive design deployed on GitHub Pages.">
+              Portfolio professionnel pour une rédactrice web. Design épuré, responsive, déployé sur GitHub Pages.
+            </p>
+
+            <div class="tech-tags">
+              <span class="tech-tag"><i class="fab fa-html5"></i> HTML</span>
+              <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS</span>
+              <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="tech-tag"><i class="fab fa-github"></i> GitHub Pages</span>
+            </div>
+
+            <a href="https://emma-mdg.github.io/portfolio-redactrice/" class="btn-project" target="_blank" rel="noopener"
+              data-fr="Voir le site"
+              data-en="View Website">
+              Voir le site <i class="fas fa-external-link-alt"></i>
+            </a>
+
+          </div>
+        </div>
+      </article>
+
+      <!-- Projet 3 : ERP Soavokatra -->
+      <article class="project-card" data-category="python en-cours" data-aos="fade-up" data-aos-delay="300">
+        <div class="project-visual">
+          <img src="./ASSETS/MEDIAS/soavokatra-screenshot.png" alt="ERP Soavokatra Dashboard">
+          <div class="badge">
+            <span class="project-badge badge-flagship"
+                  data-fr="PROJET PHARE"
+                  data-en="FLAGSHIP PROJECT">
+              PROJET PHARE
+            </span>
+
+            <span class="project-badge badge-client">CLIENT</span>
+          </div>  
+        </div>
+        <div class="project-overlay">
+          <div class="project-info">
+            <h3>ERP Soavokatra</h3>
+            
+            <p data-fr="Système de gestion complet pour une PME malgache. Dashboard KPI, stocks, commandes, factures, RH."
+              data-en="End-to-end management system for a Malagasy SME, including KPI dashboards, inventory, order management, invoicing, and HR modules.">
+              Système de gestion complet pour une PME malgache. Dashboard KPI, stocks, commandes, factures, RH.
+            </p>
+
+            <div class="tech-tags">
+              <span class="tech-tag tech-tag--python"><i class="fab fa-python"></i> Python</span>
+              <span class="tech-tag tech-tag--python">Django</span>
+              <span class="tech-tag tech-tag--python">PostgreSQL</span>
+              <span class="tech-tag tech-tag--python">JavaScript</span>
+            </div>
+
+            <span class="btn-project btn-project--disabled"
+                  data-html="true"
+                  data-fr="<i class='fas fa-clock'></i> Démo bientôt"
+                  data-en="<i class='fas fa-clock'></i> Coming soon">
+              <i class="fas fa-clock"></i> Démo bientôt
+            </span>
+
+          </div>
+        </div>
+      </article>
+
+      <!-- Projet 4 : Blog Django (en cours) -->
+      <article class="project-card" data-category="python en-cours" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-visual project-coming-soon">
+          <div class="coming-icon">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+
+          <div class="coming-label"
+              data-fr="En construction"
+              data-en="In progress">
+            En construction
+          </div>
+
+          <div class="badge">
+            <span class="project-badge badge-client">CLIENT</span>
+          </div>
+        </div>
+        <div class="project-overlay">
+          <div class="project-info">
+            <h3 data-fr="BLOG"
+                data-en="Blog Project">
+              BLOG
+            </h3>
+
+            <p data-fr="Application web complète avec Django et PostgreSQL. Déploiement en cours."
+              data-en="Full-stack web application built with Django and PostgreSQL. Currently being deployed.">
+              Application web complète avec Django et PostgreSQL. Déploiement en cours.
+            </p>
+
+            <div class="tech-tags">
+              <span class="tech-tag tech-tag--python"><i class="fab fa-python"></i> Python</span>
+              <span class="tech-tag tech-tag--python">Django</span>
+              <span class="tech-tag tech-tag--python">PostgreSQL</span>
+            </div>
+
+            <span class="btn-project btn-project--disabled"
+                  data-html="true"
+                  data-fr="<i class='fas fa-clock'></i> Bientôt disponible"
+                  data-en="<i class='fas fa-clock'></i> Coming soon">
+              <i class="fas fa-clock"></i> Bientôt disponible
+            </span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="section-contact" class="contact">
+    <div class="contact-trigger">
+      <h2 class="contact-heading"
+          data-fr="CONTACTEZ-MOI ICI"
+          data-en="Get in touch">
+        <span>CONTACTEZ-MOI ICI</span>
+      </h2>
+      <span class="contact-emoji" onclick="togglePopup()" role="button" aria-label="Ouvrir le formulaire" tabindex="0">📩</span>
+    </div>
+
+    <div class="contact-popup" id="popup">
+      <div class="contact-content">
+        <img src="./ASSETS/MEDIAS/logo_png.png" alt="Logo Olga Andriamiharisoa">
+        <div class="contact-form">
+          <p 
+            data-html="true"
+            data-fr="Avez-vous <strong>un projet web</strong> ? Discutons-en !"
+            data-en="Got a <strong>web project</strong>? Let’s discuss it!">
+            Avez-vous <strong>un projet web</strong> ? Discutons-en !
+          </p>
+
+          <form action="https://formspree.io/f/meewejba" method="POST">
+            <div class="form-group">
+               <input type="text"
+                      name="name"
+                      data-fr-placeholder="Votre nom"
+                      data-en-placeholder="Your name"
+                      placeholder="Votre nom"
+                      required>
+            </div>
+            <div class="form-group">
+              <input type="email"
+                    name="email"
+                    data-fr-placeholder="Votre adresse email"
+                    data-en-placeholder="Your email address"
+                    placeholder="Votre adresse email"
+                    required>
+                    
+            </div>
+            <div class="form-group">
+               <textarea name="message"
+                rows="4"
+                data-fr-placeholder="Votre message"
+                data-en-placeholder="Your message here"
+                placeholder="Votre message"
+                required></textarea>
+            </div>
+
+            <button type="submit"
+                    class="btn-submit"
+                    data-fr="Envoyer le message"
+                    data-en="Send message">
+              Envoyer
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h2>Olga ANDRIAMIHARISOA</h2>
+        <img src="./ASSETS/MEDIAS/logo_png.png" alt="Logo Olga dévelopeur python et web" width="40">
+
+        <p data-fr="Automatisation & API · Création de sites web modernes et performants"
+          data-en="Automation & APIs · Building modern, high-performance websites">
+          Automatisation & API · Création de sites modernes et performants
+        </p>
+
+      </div>
+      <nav class="footer-links" aria-label="Liens rapides">
+        <h3 data-fr="Liens rapides"
+            data-en="Quick access">
+          Liens rapides
+        </h3>
+        <ul>
+          <li>
+            <a href="#section-about"
+              data-fr="À propos"
+              data-en="About me">
+              À propos
+            </a>
+          </li>
+
+          <li>
+            <a href="#section-exploits"
+              data-fr="Mes réalisations"
+              data-en="My work">
+              Mes réalisations
+            </a>
+          </li>
+
+          <li>
+            <a href="#section-contact"
+              data-fr="Me contacter"
+              data-en="Get in touch">
+              Me contacter
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p data-html="true"
+        data-fr="© 2024 <a href='#section-hero'>Olga-dev-mdg</a> — Tous droits réservés."
+        data-en="© 2024 <a href='#section-hero'>Olga-dev-mdg</a> — All rights reserved.">
+        © 2024 <a href="#section-hero">Olga-dev-mdg</a> — Tous droits réservés.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="./ASSETS/JS/script.js"></script>
+
+</body>
+</html>

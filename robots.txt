@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://olga-dev-mdg.github.io/sitemap.xml

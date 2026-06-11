@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Page introuvable</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #2c2c2c;
+      color: white;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      max-width: 900px;
+      padding: 20px;
+    }
+
+    .logo {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .logo img {
+      width: 180px;
+      max-width: 100%;
+      filter: drop-shadow(0 0 10px rgba(0,0,0,0.5));
+    }
+
+    .content {
+      flex: 2;
+    }
+
+    .content h1 {
+      font-size: 80px;
+      color: #ff4c4c;
+      margin-bottom: 10px;
+    }
+
+    .content p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #ddd;
+    }
+
+    .content a {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #ff4c4c;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .content a:hover {
+      background: #e63b3b;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .content h1 {
+        font-size: 60px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="./MEDIAS/logo_png.png" alt="Logo">
+    </div>
+
+    <!-- TEXTE -->
+    <div class="content">
+      <h1>404</h1>
+      <p>
+        Bonjour, c’est Olga ANDRIAMIHARISOA.<br>
+        La page que vous cherchez n’existe pas ou a été déplacée.
+      </p>
+
+      <a href="./index.html">⬅ Mon site</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
